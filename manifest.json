@@ -1,0 +1,23 @@
+{
+    "name": "Apple Browser iOS 26",
+    "short_name": "Safari 26",
+    "description": "Концепт будущего браузера от Apple с оригинальной иконкой Safari",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#000000",
+    "theme_color": "#1c1c1e",
+    "icons": [
+        {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/Safari_browser_logo.svg",
+            "sizes": "192x192",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        },
+        {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/Safari_browser_logo.svg",
+            "sizes": "512x512",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ]
+}
